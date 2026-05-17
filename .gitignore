@@ -1,0 +1,168 @@
+# Django
+*.log
+*.pot
+*.pyc
+*.pyo
+__pycache__/
+*.sqlite3
+*.sqlite
+db.sqlite3
+media/
+staticfiles/
+static/
+*.mo
+*.po~
+
+# Environment variables
+.env
+.env.*
+!.env.example
+!.env.template
+venv/
+env/
+.envrc
+
+# Python
+*.py[cod]
+*$py.class
+*.so
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.eggs/
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+*.manifest
+*.spec
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+pythonenv*
+.venv
+.virtualenv
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+.idea_modules/
+.idea/vcs.xml
+.idea/dataSources.xml
+.idea/dataSources.ids
+.idea/inspectionProfiles/
+.idea/jsLibraryMappings.xml
+.idea/libraries/
+.idea/sqldialects.xml
+.idea/workspace.xml
+.idea/misc.xml
+.idea/modules.xml
+.idea/dbnavigator.xml
+.idea/dictionaries/
+
+# PyCharm User-specific (ignore but keep project settings)
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/dictionaries
+.idea/**/shelf
+
+# VS Code (if you ever switch)
+.vscode/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Uploads and media
+uploads/
+media/
+staticfiles/
+static/
+data/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+*.swp
+*.swo
+*~
+.directory
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+*.pid
+
+# Redis
+dump.rdb
+
+# Sentry
+.sentry-native/
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+.env.local
+.venv/
+
+# Backup files
+*.bak
+*.backup
+*.orig
+
+# pytest
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+.mypy_cache/
+
+# pre-commit
+.pre-commit-config.yaml.local
+
+# Docker
+docker-compose.override.yml
+docker-compose.local.yml
+.dockerignore
+
+# Secret/credential files
+*.pem
+*.key
+*.crt
+secret_key.txt
+secret_key.py
+config.local.py
+settings_local.py
+credentials.json
+*.secret.yaml
