@@ -1,6 +1,7 @@
 from confluent_kafka import Producer
 import json
-import parsing
+from parsing import get_conference_data
+import sys
 
 producer_config = {
     'bootstrap.servers': 'kafka:9092',
@@ -15,7 +16,12 @@ def delivery_report(err, msg):
     else:
         print('Message delivered to {} [{}]'.format(msg.topic(), msg.partition()))
 
-for conference in parsing.data:
+if len(sys.argv) > 1:
+    data = get_conference_data(sys.argv[1])
+else:
+    raise Exception('Please provide a conference name')
+
+for conference in data:
     producer.produce(
         topic='conferences',
         key=conference['name'],
