@@ -135,6 +135,7 @@ dump.rdb
 *.sqlite
 .env.local
 .venv/
+notifications/
 
 # Backup files
 *.bak

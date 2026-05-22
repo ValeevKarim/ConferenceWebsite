@@ -5,7 +5,7 @@ import sys
 
 producer_config = {
     'bootstrap.servers': 'kafka:9092',
-    'client.id': 'python-producer'
+    'client.id': 'parsing-producer'
 }
 
 producer = Producer(producer_config)
@@ -24,7 +24,7 @@ else:
 for conference in data:
     producer.produce(
         topic='conferences',
-        key=conference['name'],
+        key='conference.parsed',
         value=json.dumps(conference),
         callback=delivery_report
     )
