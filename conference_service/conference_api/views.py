@@ -9,3 +9,4 @@ class ConferenceViewSet(viewsets.ModelViewSet):
     queryset = Conference.objects.all()
     serializer_class = ConferenceSerializer
 # Create your views here.
+

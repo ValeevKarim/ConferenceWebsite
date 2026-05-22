@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Conferences</title>
+</head>
+<body>
+<ul>
+  {% for conference in conferences %}
+    <li>{{ conference }}</li>
+  {% empty %}
+    <li>No items available.</li>
+  {% endfor %}
+</ul>
+</body>
+</html>
